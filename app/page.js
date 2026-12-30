@@ -1,4 +1,11 @@
 import Link from "next/link";
+
+export const metadata = {
+  title: "Know Your Digital Rights",
+  description: "CyberClause teaches people in Ghana about cybersecurity, data protection and the law in English and Twi. Explore 30 law flyers, play games and stay safer online.",
+  alternates: { canonical: "/" }
+};
+
 export default function Home() {
   return (
     <>

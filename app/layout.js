@@ -2,8 +2,28 @@ import Link from "next/link";
 import "./globals.css";
 import SiteHeader from "./site-header";
 export const metadata = {
-  title: "CyberClause | Unwrap the Law",
-  description: "Cybersecurity and data protection awareness in Ghana, in English and Twi.",
+  title: {
+    default: "CyberClause | Digital Rights Made Clear",
+    template: "%s | CyberClause"
+  },
+  description: "CyberClause helps people in Ghana understand cybersecurity, data protection and the law — in English and Twi. Explore 30 law flyers, play scam-spotting games, and know your digital rights.",
+  keywords: ["cyber clause", "CyberClause", "cybersecurity Ghana", "data protection Ghana", "digital rights Ghana", "cyber law Ghana", "Act 843", "Act 1038", "online safety Ghana", "cyber awareness Twi"],
+  authors: [{ name: "CyberClause" }],
+  metadataBase: new URL("https://cyberclause.com"),
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    url: "https://cyberclause.com",
+    siteName: "CyberClause",
+    title: "CyberClause | Digital Rights Made Clear",
+    description: "CyberClause helps people in Ghana understand cybersecurity, data protection and the law — in English and Twi.",
+    images: [{ url: "/cyberclause-logo.jpeg", width: 800, height: 800, alt: "CyberClause logo" }]
+  },
+  twitter: {
+    card: "summary",
+    title: "CyberClause | Digital Rights Made Clear",
+    description: "CyberClause helps people in Ghana understand cybersecurity, data protection and the law — in English and Twi."
+  },
   icons: { icon: "/cyberclause-logo.jpeg" }
 };
 export default function Layout({ children }) {
