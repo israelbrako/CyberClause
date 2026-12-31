@@ -776,3 +776,119 @@ input:focus-visible { border-color: var(--green); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
+
+/* ── Outreach page ─────────────────────────────────── */
+.outreach-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 170px;
+  align-items: center;
+  gap: 32px;
+  overflow: hidden;
+  padding: clamp(28px, 5vw, 56px);
+  border-radius: 28px;
+  background:
+    radial-gradient(circle at 90% 15%, rgba(255, 198, 56, .28), transparent 25%),
+    linear-gradient(135deg, #11163c, #242b5a);
+}
+.outreach-hero .eyebrow { color: #ffe08a; }
+.outreach-hero h1 { margin: 0 0 14px; color: #fff; font-size: clamp(36px, 5.5vw, 56px); }
+.outreach-hero h1 em { color: var(--yellow); font-style: normal; }
+.outreach-hero-copy > p:last-child { max-width: 580px; margin: 0; color: #d7d9e5; font-size: 16px; }
+.outreach-hero-stat {
+  width: 160px;
+  height: 160px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 8px solid rgba(255, 255, 255, .72);
+  border-radius: 50%;
+  background: var(--yellow);
+  color: var(--navy);
+  box-shadow: 0 15px 34px rgba(0, 0, 0, .18);
+  transform: rotate(5deg);
+}
+.outreach-hero-stat strong { font: 800 52px/.9 "Manrope", sans-serif; letter-spacing: -.08em; }
+.outreach-hero-stat span { font-size: 16px; font-weight: 800; }
+.outreach-hero-stat small { font-size: 10px; font-weight: 700; }
+
+.outreach-grid-section { margin-top: 48px; }
+.outreach-section-head { max-width: 640px; margin-bottom: 28px; }
+.outreach-kicker { margin: 0 0 8px; color: var(--green); font-size: 10px; font-weight: 800; letter-spacing: .13em; }
+.outreach-section-head h2 { margin: 0 0 10px; }
+.outreach-section-head > p { margin: 0; font-size: 15px; }
+
+.outreach-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.outreach-card {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 8px 25px rgba(21, 26, 59, .05);
+  transition: box-shadow .2s ease, transform .2s ease;
+}
+.outreach-card:hover { box-shadow: 0 16px 36px rgba(21, 26, 59, .1); transform: translateY(-2px); }
+
+.outreach-video-wrap {
+  position: relative;
+  padding-top: 56.25%; /* 16:9 */
+  background: #0e1130;
+}
+.outreach-video-wrap iframe {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  border: 0;
+}
+
+.outreach-video-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: linear-gradient(135deg, #1a1f45, #252c5a);
+}
+.outreach-video-placeholder span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) translateY(-14px);
+  color: rgba(255,255,255,.3);
+  font-size: 36px;
+}
+.outreach-video-placeholder p {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, calc(-50% + 30px));
+  margin: 0;
+  color: rgba(255,255,255,.45);
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.outreach-card-copy { padding: 16px 20px 20px; }
+.outreach-card-copy h3 { margin: 0 0 5px; font-size: 18px; }
+.outreach-card-copy p { margin: 0; font-size: 13px; line-height: 1.6; }
+
+.outreach-card-soon { opacity: .75; }
+
+@media (max-width: 760px) {
+  .outreach-hero { grid-template-columns: minmax(0, 1fr) 112px; gap: 16px; padding: 28px; }
+  .outreach-hero-stat { width: 108px; height: 108px; border-width: 6px; }
+  .outreach-hero-stat strong { font-size: 38px; }
+  .outreach-grid { grid-template-columns: 1fr; gap: 16px; }
+}
+
+@media (max-width: 520px) {
+  .outreach-hero { grid-template-columns: 1fr; }
+  .outreach-hero-stat { display: none; }
+}
