@@ -26,13 +26,22 @@ const videos = [
     name: "Gifty Wilson",
     title: "Gifty's Church Outreach",
     note: "Cybersecurity awareness session"
+  },
+  {
+    id: "1259152131",
+    name: "Christabel Yeboah",
+    title: "Christabel's Church Outreach",
+    note: "Cybersecurity awareness session"
+  },
+  {
+    id: "1259152903",
+    name: "Datsa Gina",
+    title: "Gina's Church Outreach",
+    note: "Cybersecurity awareness session"
   }
 ];
 
-const upcoming = [
-  { name: "Christabel Yeboah", title: "Christabel's Church Outreach" },
-  { name: "Datsa Gina",        title: "Gina's Church Outreach" }
-];
+
 
 export default function Outreach() {
   return (
@@ -46,6 +55,7 @@ export default function Outreach() {
           <p>Each member of the CyberClause team visited their church to share practical guidance on cybersecurity, digital rights and staying safe online.</p>
         </div>
         <div className="outreach-hero-stat" aria-label="6 outreach sessions">
+
           <strong>6</strong>
           <span>sessions</span>
           <small>Across Ghana</small>
@@ -79,18 +89,7 @@ export default function Outreach() {
             </article>
           ))}
 
-          {upcoming.map(v => (
-            <article className="outreach-card outreach-card-soon" key={v.name}>
-              <div className="outreach-video-wrap outreach-video-placeholder">
-                <span aria-hidden="true">▶</span>
-                <p>Video coming soon</p>
-              </div>
-              <div className="outreach-card-copy">
-                <h3>{v.name}</h3>
-                <p>Cybersecurity awareness session</p>
-              </div>
-            </article>
-          ))}
+
         </div>
       </section>
     </>
